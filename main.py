@@ -1,4 +1,4 @@
-"""Write the judged Node program (main.mjs text) to /output/entry.txt."""
+"""CSV dedupe entry: emits the judged Node program text to entry.txt."""
 
 import os
 
